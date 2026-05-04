@@ -1,0 +1,26 @@
+product_id,product_name,category,unit_price,unit
+1,Coke 250ml,Beverages,15.0,bottle
+2,Royal 250ml,Beverages,15.0,bottle
+3,Sprite 250ml,Beverages,15.0,bottle
+4,Kopiko 3-in-1,Beverages,7.0,sachet
+5,Milo Sachet,Beverages,9.0,sachet
+6,C2 Apple 230ml,Beverages,18.0,bottle
+7,Nova Country Cheddar,Snacks,12.0,pack
+8,Piattos Cheese,Snacks,22.0,pack
+9,Boy Bawang,Snacks,10.0,pack
+10,Chicharon ni Mang Juan,Snacks,10.0,pack
+11,Skyflakes Crackers,Snacks,8.0,pack
+12,Argentina Corned Beef 150g,Canned Goods,42.0,can
+13,Spam Lite 340g,Canned Goods,89.0,can
+14,555 Sardines Hot,Canned Goods,20.0,can
+15,Century Tuna Flakes,Canned Goods,22.0,can
+16,Datu Puti Soy Sauce 200ml,Condiments,20.0,bottle
+17,Silver Swan Vinegar 200ml,Condiments,18.0,bottle
+18,Knorr Sinigang Mix,Condiments,10.0,sachet
+19,Magic Sarap 8g,Condiments,5.0,sachet
+20,Safeguard Soap 60g,Personal Care,22.0,piece
+21,Head & Shoulders Sachet,Personal Care,9.0,sachet
+22,Colgate 25g,Personal Care,18.0,piece
+23,Lucky Me Pancit Canton,Instant Noodles,14.0,pack
+24,Nissin Cup Noodles,Instant Noodles,22.0,cup
+25,White King Rice 1kg,Staples,58.0,pack
